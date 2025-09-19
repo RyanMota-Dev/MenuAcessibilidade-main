@@ -1,0 +1,38 @@
+body {
+    background-color: #f9e0fa;
+    color: black;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+.preto-e-branco {
+    filter: grayscale(100%);
+
+}
+
+#icones img {
+    height: 20px;
+    width: 20px;
+    size: 10000dvh;
+}
+
+
+.alto-contraste {
+    background-color: black;
+    color: rgb(75, 62, 62);
+}
+
+.alto-contraste a {
+    color: yellow;
+}
+
+
+.image {
+    display: flex;
+    justify-content: center;
+    height: 400px;
+}
+
+
+

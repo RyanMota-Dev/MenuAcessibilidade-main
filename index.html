@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acessibilidade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div id="icones">
+            <button id="libras"><img src="icons/libras.png"  title="Ferramenta Libras"></button>
+            <button id="aumentar-texto"><img src="icons/a-mais.png"  title="Ferramenta Aumentar Texto"></button>
+            <button id="diminuir-texto"><img src="icons/a-menos.png"  title="Ferramenta Diminuir Texto"></button>
+            <button id="alternar-contraste"><img src="icons/alto-contraste.png"  title="Ferramenta Auto Contraste"></button>
+            <button id="preto-e-branco"><img src="icons/preto-e-branco.png"  title="Ferramenta Preto e Branco"></button>
+            <button id="comando-de-voz"><img src="icons/voz.png"  title="Ferramenta Voz"></button>
+        </div>
+    </header>
+    <section>
+        <h3>Testando Ferramentas ACD</h3>
+        <p>Testando link <a href="outraPagina.html" > Clique aqui</a></p>
+
+    </section>
+
+
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+        <div class="vw-plugin-top-wrapper">
+        </div>
+    </div>
+    </div>
+    
+    
+    <div class="image">
+        <img src="icons/image.png" alt="Símbolos da Acessiibilidade">
+    
+    </div>
+
+
+    <div class="image">
+        <img src="icons/saturn.png" alt="Imagem de Saturno, o planeta anelado do sistema solar."> 
+    </div>
+
+
+
+    
+        <script src="script.js"></script>
+        <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+        <script>
+            new window.VLibras.Widget('https://vlibras.gov.br/app');
+        </script>
+    
+    </body>
+    </html>
+
+
+
+
+
